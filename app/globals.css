@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-black: rgb(28, 35, 43);
+  --color-grey: rgb(108, 114, 137);
+  --color-cream: rgb(242, 234, 226);
+  --color-white: rgb(255, 255, 255);
+  --color-green-500: rgb(61, 129, 104);
+  --color-green-700: rgb(26, 64, 50);
+
+  --spacing-500: 2.5rem;
+  --spacing-400: 2rem;
+  --spacing-300: 1.5rem;
+  --spacing-200: 1rem;
+
+  --shadow: 0px 25px 15px rgba(28, 35, 43, 0.7);
+  --shadow-hover: 0px 15px 15px rgba(28, 35, 43, 0.5);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.text-1 {
+  font-family: "Fraunces", Arial, Helvetica, sans-serif;
+  font-size: min(2rem);
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.text-2 {
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-size: min(1.14rem);
+  font-weight: 700;
+  line-height: 110%;
+  letter-spacing: 0;
+}
+
+.text-3 {
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-size: min(1.14rem);
+  font-weight: 500;
+  line-height: 160%;
+  letter-spacing: 0;
+}
+
+.text-4 {
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: min(0.75rem);
+  line-height: 120%;
+  letter-spacing: calc(5px);
+}
+
+.text-5 {
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: min(0.8125rem);
+  line-height: 120%;
+  letter-spacing: 0;
+  text-decoration-line: line-through;
+}
