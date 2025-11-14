@@ -1,17 +1,15 @@
-import { ReactNode } from "react";
 import Image from "next/image";
 import { buttonStyles } from "./styles";
 
 interface ButtonProps {
   label: string;
-  icon?: any;
+  icon?: string;
   type?: "button" | "submit" | "reset";
-  rest?: any;
 }
 
-const Button = ({ label, type, icon, rest }: ButtonProps) => {
+const Button = ({ label, type, icon }: ButtonProps) => {
   return (
-    <button className={buttonStyles} type={type} {...rest}>
+    <button className={buttonStyles} type={type}>
       {icon && <Image src={icon} alt={label} />}
 
       {label}
